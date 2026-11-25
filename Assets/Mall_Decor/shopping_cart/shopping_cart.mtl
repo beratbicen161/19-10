@@ -1,0 +1,12 @@
+newmtl shopping_cart
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd shopping_cart_albedo.png
+
+newmtl shopping_cart_glow
+Kd 1 1 1
+Ke 1 1 1
+illum 1
+map_Kd shopping_cart_albedo.png
+map_Ke shopping_cart_albedo.png

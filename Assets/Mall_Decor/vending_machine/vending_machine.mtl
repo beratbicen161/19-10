@@ -1,0 +1,12 @@
+newmtl vending_machine
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd vending_machine_albedo.png
+
+newmtl vending_machine_glow
+Kd 1 1 1
+Ke 1 1 1
+illum 1
+map_Kd vending_machine_albedo.png
+map_Ke vending_machine_albedo.png

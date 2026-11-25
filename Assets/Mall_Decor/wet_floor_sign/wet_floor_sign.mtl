@@ -1,0 +1,12 @@
+newmtl wet_floor_sign
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd wet_floor_sign_albedo.png
+
+newmtl wet_floor_sign_glow
+Kd 1 1 1
+Ke 1 1 1
+illum 1
+map_Kd wet_floor_sign_albedo.png
+map_Ke wet_floor_sign_albedo.png

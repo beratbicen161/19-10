@@ -1,0 +1,12 @@
+newmtl gumball_machine
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd gumball_machine_albedo.png
+
+newmtl gumball_machine_glow
+Kd 1 1 1
+Ke 1 1 1
+illum 1
+map_Kd gumball_machine_albedo.png
+map_Ke gumball_machine_albedo.png

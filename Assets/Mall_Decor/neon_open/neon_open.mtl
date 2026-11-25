@@ -1,0 +1,12 @@
+newmtl neon_open
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd neon_open_albedo.png
+
+newmtl neon_open_glow
+Kd 1 1 1
+Ke 1 1 1
+illum 1
+map_Kd neon_open_albedo.png
+map_Ke neon_open_albedo.png
