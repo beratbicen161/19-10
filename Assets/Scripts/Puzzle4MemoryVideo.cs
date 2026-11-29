@@ -10,6 +10,9 @@ public class Puzzle4MemoryVideo : MonoBehaviour
     [SerializeField] private GameObject videoRawImage;
     [SerializeField] private float fadeDuration = 0.5f;
 
+    [Header("Puzzle 5 Reveal")]
+    [SerializeField] private Puzzle5RevealManager puzzle5RevealManager;
+
     private CanvasGroup canvasGroup;
     private bool hasPlayed = false;
 
@@ -66,6 +69,9 @@ public class Puzzle4MemoryVideo : MonoBehaviour
 
         if (PuzzleManager.Instance != null)
             PuzzleManager.Instance.CompletePuzzle(4);
+
+        if (puzzle5RevealManager != null)
+            puzzle5RevealManager.RevealPuzzle5();
 
         Debug.Log("4. bulmaca tamamlandı! 5. bulmaca açıldı.");
     }
