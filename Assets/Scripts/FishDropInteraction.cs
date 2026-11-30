@@ -93,9 +93,12 @@ public class FishDropInteraction : MonoBehaviour
 
         StartCoroutine(RevealPhone());
 
+        if (PuzzleManager.Instance != null)
+            PuzzleManager.Instance.CompletePuzzle(5);
+
         Debug.Log(
-            "Puzzle 5: Balık akvaryuma bırakıldı. " +
-            "Beşinci kapı parçası oluşturuldu."
+            "Puzzle 5 tamamlandı! " +
+            "6. bulmaca aktif edildi."
         );
     }
 
