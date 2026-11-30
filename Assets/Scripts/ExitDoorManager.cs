@@ -8,6 +8,9 @@ public class ExitDoorManager : MonoBehaviour
     private AudioSource doorAppearSound;
     private bool[] unlockedParts;
 
+    public bool IsDoorSoundPlaying =>
+        doorAppearSound != null && doorAppearSound.isPlaying;
+
     private void Awake()
     {
         // ExitDoor üzerindeki Audio Source'u otomatik bul.
