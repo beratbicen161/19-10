@@ -8,6 +8,12 @@ public class PuzzleManager : MonoBehaviour
     [Header("Puzzle Settings")]
     [SerializeField] private int totalPuzzles = 8;
 
+    [Header("Testing")]
+    [SerializeField] private bool enableTestMode = false;
+
+    [Range(1, 8)]
+    [SerializeField] private int testStartPuzzle = 7;
+
     private int currentPuzzle = 1;
 
     private void Awake()
@@ -19,6 +25,17 @@ public class PuzzleManager : MonoBehaviour
         }
 
         Instance = this;
+
+        if (enableTestMode)
+        {
+            currentPuzzle = Mathf.Clamp(
+                testStartPuzzle, 1, totalPuzzles
+            );
+
+            Debug.Log(
+                "TEST MODE - Aktif bulmaca: " + currentPuzzle
+            );
+        }
     }
 
     public bool IsPuzzleActive(int puzzleNumber)
