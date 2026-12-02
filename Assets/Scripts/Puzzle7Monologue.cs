@@ -14,6 +14,9 @@ public class Puzzle7Monologue : MonoBehaviour
     [SerializeField] private CameraShake cameraShake;
     [SerializeField] private ExitDoorManager exitDoorManager;
 
+    [Header("Final Timer")]
+    [SerializeField] private FinalTimer finalTimer;
+
     [Header("Timing")]
     [SerializeField] private float minimumShakeWait = 0.6f;
 
@@ -36,7 +39,7 @@ public class Puzzle7Monologue : MonoBehaviour
         if (subtitleText == null)
         {
             Debug.LogError(
-                "Puzzle 7 Subtitle Text atanmamış!"
+                "Puzzle 7: Subtitle Text atanmamış!"
             );
             return;
         }
@@ -82,5 +85,17 @@ public class Puzzle7Monologue : MonoBehaviour
         HasFinished = true;
 
         Debug.Log("Puzzle 7: İç monolog tamamlandı.");
+
+        if (finalTimer != null)
+        {
+            finalTimer.StartTimer();
+            Debug.Log("Puzzle 8: Final sayacı başladı.");
+        }
+        else
+        {
+            Debug.LogWarning(
+                "Puzzle 7: FinalTimer referansı atanmamış!"
+            );
+        }
     }
 }

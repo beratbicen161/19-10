@@ -17,7 +17,13 @@ public class SafeInteraction : MonoBehaviour
     [Header("Player")]
     [SerializeField] private PlayerMovement playerMovement;
 
+    private SafeCombinationLock safeCombinationLock;
     private bool panelOpen = false;
+
+    private void Awake()
+    {
+        safeCombinationLock = GetComponent<SafeCombinationLock>();
+    }
 
     private void Start()
     {
@@ -41,20 +47,29 @@ public class SafeInteraction : MonoBehaviour
             return;
         }
 
+        // Kasa açıldıysa artık kasa etkileşimini kapat.
+        if (safeCombinationLock != null &&
+            safeCombinationLock.IsUnlocked)
+        {
+            HidePrompt();
+            return;
+        }
+
         bool puzzleActive =
             PuzzleManager.Instance != null &&
             PuzzleManager.Instance.IsPuzzleActive(8);
 
         if (!puzzleActive)
         {
-            if (interactionPrompt != null)
-                interactionPrompt.SetActive(false);
-
+            HidePrompt();
             return;
         }
 
         if (playerCamera == null || safeCollider == null)
+        {
+            HidePrompt();
             return;
+        }
 
         Ray ray = new Ray(
             playerCamera.transform.position,
@@ -79,10 +94,14 @@ public class SafeInteraction : MonoBehaviour
 
     private void OpenPanel()
     {
+        // Kilidi açılmış kasa tekrar incelenemez.
+        if (safeCombinationLock != null &&
+            safeCombinationLock.IsUnlocked)
+            return;
+
         panelOpen = true;
 
-        if (interactionPrompt != null)
-            interactionPrompt.SetActive(false);
+        HidePrompt();
 
         if (playerMovement != null)
             playerMovement.enabled = false;
@@ -111,10 +130,18 @@ public class SafeInteraction : MonoBehaviour
         Cursor.visible = false;
     }
 
+    private void HidePrompt()
+    {
+        if (interactionPrompt != null &&
+            interactionPrompt.activeSelf)
+        {
+            interactionPrompt.SetActive(false);
+        }
+    }
+
     private void OnDisable()
     {
-        if (interactionPrompt != null)
-            interactionPrompt.SetActive(false);
+        HidePrompt();
 
         if (panelOpen)
             ClosePanel();
