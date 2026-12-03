@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using TMPro;
 
 public class FinalTimer : MonoBehaviour
@@ -24,6 +25,9 @@ public class FinalTimer : MonoBehaviour
 
     [Header("Heartbeat Sound")]
     [SerializeField] private AudioSource heartbeatAudio;
+
+    [Header("Bad Ending")]
+    [SerializeField] private string badEndingScene = "BadEnding";
 
     private float currentTime;
     private bool isRunning = false;
@@ -63,9 +67,9 @@ public class FinalTimer : MonoBehaviour
             StopHeartbeat();
             UpdateTimerDisplay();
 
-            Debug.Log("Final sayacı doldu! Kötü son.");
+            Debug.Log("19:10 - Bad Ending!");
 
-            // Kötü son sistemi daha sonra eklenecek.
+            SceneManager.LoadScene(badEndingScene);
             return;
         }
 

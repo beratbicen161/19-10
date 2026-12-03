@@ -11,6 +11,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Mall_Main.unity
     guid: a65e159070355ec4da017d0bcbb22f93
+  - enabled: 1
+    path: Assets/Scenes/GoodEnding.unity
+    guid: e83fdff62b856b3429f6e4cfeb6bc044
+  - enabled: 1
+    path: Assets/Scenes/BadEnding.unity
+    guid: 544a00378da811a468659c833b6a65e4
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
