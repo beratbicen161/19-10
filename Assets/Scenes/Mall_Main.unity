@@ -86809,7 +86809,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   totalPuzzles: 8
-  enableTestMode: 1
+  enableTestMode: 0
   testStartPuzzle: 7
 --- !u!4 &1831431061
 Transform:
