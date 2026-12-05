@@ -17,9 +17,13 @@ public class PlayerMovement : MonoBehaviour
     private float verticalVelocity;
     private float cameraRotation;
 
+    private float lastSavedSensitivity = -1f;
+
     void Start()
     {
         controller = GetComponent<CharacterController>();
+
+        UpdateMouseSensitivity();
 
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
@@ -27,8 +31,21 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
+        UpdateMouseSensitivity();
         Move();
         Look();
+    }
+
+    void UpdateMouseSensitivity()
+    {
+        float savedSensitivity =
+            PlayerPrefs.GetFloat("MouseSensitivity", 0.15f);
+
+        if (Mathf.Approximately(savedSensitivity, lastSavedSensitivity))
+            return;
+
+        lastSavedSensitivity = savedSensitivity;
+        mouseSensitivity = savedSensitivity;
     }
 
     void Move()
