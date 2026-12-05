@@ -19,9 +19,7 @@ public class Puzzle8Monologue : MonoBehaviour
 
     private readonly string[] lines =
     {
-        "İşte bu... Buradan çıkmamı sağlayacak anahtar.",
-        "Artık her şeyi hatırlıyorum... O gece, o kaza...",
-        "Ne olursa olsun, bu kapının ardında ne olduğunu öğrenmeliyim."
+        "Kızım..."
     };
 
     private bool hasPlayed = false;
@@ -35,9 +33,7 @@ public class Puzzle8Monologue : MonoBehaviour
 
         if (subtitleText == null)
         {
-            Debug.LogError(
-                "Puzzle 8: Subtitle Text atanmamış!"
-            );
+            Debug.LogError("Puzzle 8: Subtitle Text atanmamış!");
             return;
         }
 

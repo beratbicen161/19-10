@@ -13,13 +13,8 @@ public class Puzzle2MemoryMonologue : MonoBehaviour
 
     private readonly string[] sentences =
     {
-        "Ne... Neydi bu?!",
-        "Az önce... Arabaların sesini mi duydum?",
-        "Ama... buranın içinde nasıl olur?!",
-        "Bir dakika... Gözümün önüne bir şey geldi.",
-        "Bir yol... Yağmur...",
-        "Hayır... Hayır, hiçbir şey hatırlayamıyorum!",
-        "Bana neler oluyor?!"
+        "Rüyada mıyım acaba?",
+        "Anlam veremiyorum..."
     };
 
     public void StartMonologue()

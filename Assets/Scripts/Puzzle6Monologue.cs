@@ -19,9 +19,9 @@ public class Puzzle6Monologue : MonoBehaviour
 
     private readonly string[] lines =
     {
-        "Bu ses... Sanki daha önce de duymuştum.",
-        "Neden para çekmek zorunda olduğumu hatırlayamıyorum?",
-        "Her şey birbirine bağlanıyor... Ama hâlâ eksik bir şey var."
+        "Alışveriş... Kızımın doğum günü içindi.",
+        "Buradan çıkıp petshopa gidecektim.",
+        "Sonra... Ne oldu?"
     };
 
     private bool hasPlayed = false;

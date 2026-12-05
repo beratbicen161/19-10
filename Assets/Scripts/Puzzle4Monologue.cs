@@ -21,9 +21,8 @@ public class Puzzle4Monologue : MonoBehaviour
 
     private readonly string[] lines =
     {
-        "Bu melodi... Neden bu kadar tanıdık geliyor?",
-        "Bir doğum günü... Sanki çok önemli bir şeyi unuttum.",
-        "Ne kadar uğraşsam da hatırlayamıyorum... Burada neler oluyor?"
+        "13 Ocak 2006...",
+        "Kızım 4 yaşına girecek..."
     };
 
     private bool hasPlayed = false;

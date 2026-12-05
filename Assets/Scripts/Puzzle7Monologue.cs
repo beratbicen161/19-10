@@ -22,9 +22,8 @@ public class Puzzle7Monologue : MonoBehaviour
 
     private readonly string[] lines =
     {
-        "O kazada... gerçekten yalnız mıydım?",
-        "Birinde yanlarındayım... diğerinde ise yokum.",
-        "Bunlar geçmişim mi... yoksa henüz yaşanmamış bir şey mi?"
+        "Bir anlık dikkat dağınıklığıydı...",
+        "Öldüm mü?"
     };
 
     private bool hasPlayed = false;

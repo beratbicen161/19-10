@@ -17,10 +17,7 @@ public class Puzzle2Monologue : MonoBehaviour
     private readonly string[] sentences =
     {
         "Yine aynı sarsıntı...",
-        "Bu sefer ne değişti?",
-        "Az önceki ses... yine kapıdan mı geldi?",
-        "İlk notta her bir bulmaca beni çıkışa biraz daha yaklaştıracak diyordu.",
-        "Ama bu saat... 19:10...",
+        "19:10...",
         "Neden sürekli karşıma çıkıyor?"
     };
 

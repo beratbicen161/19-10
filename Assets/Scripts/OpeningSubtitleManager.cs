@@ -13,13 +13,12 @@ public class OpeningSubtitleManager : MonoBehaviour
 
     private string[] sentences =
     {
-        "Neredeyim ben...? Ne... ne oluyor burada?",
-        "Burası bir alışveriş merkezi mi? Benim burada ne işim var?",
-        "Bu sessizlik de ne böyle...? Kimse yok mu?!",
-        "Bir saniye... Buraya nasıl geldiğimi hatırlamıyorum. Bu nasıl mümkün olabilir?",
-        "Biri benimle oyun mu oynuyor...? Burada bir şeyler ters gidiyor.",
-        "Tamam... Sakin ol. Önce etrafa bakmalıyım. Belki bir çıkış bulabilirim.",
-        "Dur bir dakika... Önümde bir kâğıt var."
+        "Neredeyim ben?",
+        "Ne oluyor?",
+        "Nasıl geldim buraya?",
+        "Çok soğuk burası... Kimse yok mu?",
+        "Buradan hemen çıkmam lazım.",
+        "Çıkış kapısı yok mu buranın?"
     };
 
     private IEnumerator Start()

@@ -15,12 +15,8 @@ public class PuzzleMonologue : MonoBehaviour
     private string[] sentences =
     {
         "Ne... ne oluyor?!",
-        "Bütün bina sarsıldı...",
-        "Ama hiçbir şey yıkılmadı.",
-        "Bu yer... normal değil.",
-        "Az önce metalik bir ses duydum.",
         "Sanki bir şey yerinden oynadı...",
-        "Buradan çıkmanın bir yolu olmalı."
+        "Buradan çıkmak istiyorum."
     };
 
     public void StartMonologue()

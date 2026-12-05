@@ -14,13 +14,8 @@ public class Puzzle3Monologue : MonoBehaviour
 
     private readonly string[] lines =
     {
-        "Yine sarsıntı... Burada normal olan hiçbir şey yok mu?",
-        "Ama o alışveriş listesi...",
         "Süt, yumurta, un, mumlar...",
-        "Bir dakika... Neden bunlar bana bu kadar tanıdık geliyor?",
-        "Az önce küçük bir kız gördüm sanki... Bir pastanın başındaydı.",
-        "Yüzünü hatırlayamıyorum.",
-        "Neyse... Önce şu markete bakmalıyım."
+        "Kafayı yemek üzereyim."
     };
 
     private bool hasPlayed = false;
