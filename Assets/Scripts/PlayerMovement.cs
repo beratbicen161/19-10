@@ -6,7 +6,6 @@ using UnityEngine.InputSystem;
 public class PlayerMovement : MonoBehaviour
 {
     public float walkSpeed = 3f;
-    public float runSpeed = 5f;
     public float mouseSensitivity = 0.15f;
     public float gravity = -9.81f;
 
@@ -50,13 +49,7 @@ public class PlayerMovement : MonoBehaviour
 
         direction = direction.normalized;
 
-        bool running = canMove &&
-                       Keyboard.current != null &&
-                       Keyboard.current.leftShiftKey.isPressed;
-
-        float speed = running ? runSpeed : walkSpeed;
-
-        controller.Move(direction * speed * Time.deltaTime);
+        controller.Move(direction * walkSpeed * Time.deltaTime);
 
         if (controller.isGrounded && verticalVelocity < 0)
             verticalVelocity = -2f;
