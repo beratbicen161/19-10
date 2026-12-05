@@ -6936,15 +6936,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.84705883, g: 0.78039217, b: 0.6392157, a: 0.392}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 21300000, guid: 7daf4c7e35cb46e48ad65f3ef45ec091, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -20252,11 +20252,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\xD6L\xDC AVM'YE HO\u015E GELD\u0130N\r\n\r\nNerede oldu\u011Funu merak
-    ediyorsun, de\u011Fil mi?\r\n\r\nEtraf\u0131na dikkatlice bak.\r\n\r\nBir \u015Fey
-    fark ettin mi?\r\n\r\nBu al\u0131\u015Fveri\u015F merkezinin hi\xE7bir \xE7\u0131k\u0131\u015F
-    kap\u0131s\u0131 yok.\r\n\r\nBuradan \xF6ylece \xE7\u0131kamazs\u0131n.\r\n\r\nAma
-    bir \xE7\u0131k\u0131\u015F yolu var..."
+  m_text: "HO\u015E GELD\u0130N\n\nBuraya nas\u0131l geldi\u011Fini hat\u0131rlam\u0131yorsun,
+    de\u011Fil mi?\n\nNe kadar d\xFC\u015F\xFCnsen de bir \u015Fey de\u011Fi\u015Fmeyecek.\n\nBuras\u0131
+    eskiden kalabal\u0131kt\u0131.\n\n\u015Eimdi sadece sen vars\u0131n.\n\nAma merak
+    etme.\n\nBurada sonsuza kadar kalmayacaks\u0131n.\n\nEn az\u0131ndan... umar\u0131m."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -20265,8 +20264,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4280100144
-  m_fontColor: {r: 0.1882353, g: 0.14509805, b: 0.11372549, a: 1}
+    rgba: 4294177779
+  m_fontColor: {r: 0.9528302, g: 0.9528302, b: 0.9528302, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -26274,6 +26273,135 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -3582796905189240482, guid: 34b50f0bda1bff2448a705f48f908041, type: 3}
   m_PrefabInstance: {fileID: 768637272}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &552596601
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 552596603}
+  - component: {fileID: 552596602}
+  m_Layer: 0
+  m_Name: BackgroundMusic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &552596602
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 552596601}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: e0513973659732b4fa41363c1d51cfc1, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 0.05
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &552596603
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 552596601}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.3524191, y: -0.9413117, z: -4.3624344}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &552894042 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 5f820f9814e7b6d4288e3c64daa472bd, type: 3}
@@ -30656,7 +30784,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &696149624
 RectTransform:
   m_ObjectHideFlags: 0
@@ -39891,10 +40019,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u015E\u0130FRE DO\u011ERU\n\n1. HAFIZA PAR\xC7ASI BULUNDU\n\n\xC7IKI\u015E
-    KAPISI: %12,5 TAMAMLANDI\n\nSIRADAK\u0130 \u0130PUCU\n\nHareketsiz bedenlerin
-    n\xF6bet tuttu\u011Fu,\nunutulmu\u015F k\u0131yafetlerin sahiplerini bekledi\u011Fi
-    yerde,\nikinci s\u0131r seni bekliyor."
+  m_text: "**\u015E\u0130FRE DO\u011ERU**\n\nBir \u015Feyler de\u011Fi\u015Fmek \xFCzere.\n\nHen\xFCz
+    yolun ba\u015F\u0131ndas\u0131n.\n\nCamlar\u0131n ard\u0131nda sessizce bekleyenler...\n\n\xDCzerlerindeki
+    k\u0131yafetler eskidi.\n\nAma onlar h\xE2l\xE2 birini bekliyor."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -40030,7 +40157,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'LAST CUSTOMER: 19:10'
+  m_text: "SON M\xDC\u015ETER\u0130 : 19:10"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -41270,15 +41397,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.84705883, g: 0.78039217, b: 0.6392157, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 21300000, guid: 7daf4c7e35cb46e48ad65f3ef45ec091, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -43814,13 +43941,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "SEK\u0130Z PAR\xC7A, TEK \xC7IKI\u015E\r\n\r\nBu AVM'nin sekiz farkl\u0131
-    noktas\u0131na sekiz s\u0131r saklad\u0131m.\r\n\r\nHer \xE7\xF6zd\xFC\u011F\xFCn
-    s\u0131r seni bir sonrakine g\xF6t\xFCrecek.\r\n\r\n\xC7\xF6zd\xFC\u011F\xFCn
-    her bulmaca, \xE7\u0131k\u0131\u015Fa giden yolun bir par\xE7as\u0131n\u0131
-    ortaya \xE7\u0131karacak.\r\n\r\nSekiz par\xE7ay\u0131 da tamamlad\u0131\u011F\u0131nda
-    buradan ayr\u0131labileceksin.\r\n\r\nAma unutma...\r\n\r\nBurada her \u015Fey
-    g\xF6r\xFCnd\xFC\u011F\xFC gibi de\u011Fildir."
+  m_text: "UNUTULANLAR\n\nBaz\u0131 \u015Feyler unutulmak i\xE7in de\u011Fildir.\n\nNe
+    kadar u\u011Fra\u015F\u0131rsan u\u011Fra\u015F,\nge\xE7mi\u015Finden ka\xE7amazs\u0131n.\n\nBurada
+    g\xF6rd\xFC\u011F\xFCn hi\xE7bir \u015Fey tesad\xFCf de\u011Fil.\n\nCevaplar\u0131
+    aramaya devam et.\n\nBelki sonunda neden burada oldu\u011Funu hat\u0131rlars\u0131n.\n\nBelki
+    de hat\u0131rlamamak daha iyidir."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -43829,8 +43954,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4280100144
-  m_fontColor: {r: 0.1882353, g: 0.14509805, b: 0.11372549, a: 1}
+    rgba: 4294177779
+  m_fontColor: {r: 0.9529412, g: 0.9529412, b: 0.9529412, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -49840,8 +49965,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4280229687
-  m_fontColor: {r: 0.21698111, g: 0.11974901, b: 0.11974901, a: 1}
+    rgba: 4294506744
+  m_fontColor: {r: 0.9716981, g: 0.9716981, b: 0.9716981, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -51432,15 +51557,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.84705883, g: 0.78039217, b: 0.6392157, a: 0.392}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 21300000, guid: 7daf4c7e35cb46e48ad65f3ef45ec091, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -65345,12 +65470,12 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_text: "PERSONEL NOTU \u2014 KAYIP M\xDC\u015ETER\u0130\n\nD\xFCn ak\u015Fam bir
-    m\xFC\u015Fteri ma\u011Fazaya geri d\xF6nd\xFC.\n\nElinde bir al\u0131\u015Fveri\u015F
-    po\u015Feti vard\u0131. Kasaya yakla\u015Ft\u0131 fakat sistemde ona ait hi\xE7bir
-    \xF6deme kayd\u0131 bulunamad\u0131.\n\nG\xFCvenlik kameralar\u0131 da o saatlerde
-    \xE7al\u0131\u015Fm\u0131yordu.\n\nM\xFC\u015Fteri aniden ortadan kayboldu.\n\nGeriye
-    yaln\u0131zca \xFC\xE7 par\xE7aya ayr\u0131lm\u0131\u015F bir fi\u015F kald\u0131.\n\nPar\xE7alar
-    h\xE2l\xE2 ma\u011Fazan\u0131n i\xE7inde olmal\u0131.\n\nSon i\u015Flem: 19:10"
+    m\xFC\u015Fteri ma\u011Fazaya geldi.\n\nKimse onun i\xE7eri girdi\u011Fini g\xF6rmedi.\n\nKasaya
+    yakla\u015Ft\u0131 ama hi\xE7bir \u015Fey sat\u0131n almad\u0131.\n\nBir s\xFCre
+    sonra ortadan kayboldu.\n\nG\xFCvenlik kameralar\u0131nda ona ait hi\xE7bir g\xF6r\xFCnt\xFC
+    yoktu.\n\nGeride yaln\u0131zca \xFC\xE7e ayr\u0131lm\u0131\u015F bir k\xE2\u011F\u0131t
+    b\u0131rakt\u0131.\n\nPar\xE7alar\u0131n nereye da\u011F\u0131ld\u0131\u011F\u0131n\u0131
+    kimse bilmiyor.\n\nSon kay\u0131t: 19:10"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -65359,8 +65484,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4280100144
-  m_fontColor: {r: 0.1882353, g: 0.14509805, b: 0.11372549, a: 1}
+    rgba: 4292269782
+  m_fontColor: {r: 0.8396226, g: 0.8396226, b: 0.8396226, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -67484,7 +67609,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 300, y: 60}
+  m_AnchoredPosition: {x: 0, y: -100}
   m_SizeDelta: {x: 260, y: 320}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1343612190
@@ -76773,7 +76898,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -100}
+  m_AnchoredPosition: {x: 300, y: 60}
   m_SizeDelta: {x: 260, y: 320}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1528581658
@@ -77296,7 +77421,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1554055961
 RectTransform:
   m_ObjectHideFlags: 0
@@ -77349,15 +77474,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.84705883, g: 0.78039217, b: 0.6392157, a: 0.392}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 21300000, guid: 7daf4c7e35cb46e48ad65f3ef45ec091, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -79851,7 +79976,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 151, y: -143}
   m_SizeDelta: {x: 720, y: 490}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1635410619
@@ -79874,8 +79999,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "UNUTMA!\n\nMumlar\u0131 yakmadan pasta tamamlanm\u0131\u015F say\u0131lmaz.\n\nBu
-    kez hi\xE7bir \u015Fey eksik kalmas\u0131n."
+  m_text: "UNUTMA!\n\nMumlar h\xE2l\xE2 yak\u0131lmay\u0131 bekliyor.\n\nBirileri
+    de o mumlar\u0131n s\xF6nmesini..."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -79884,8 +80009,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4280100144
-  m_fontColor: {r: 0.1882353, g: 0.14509805, b: 0.11372549, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -83158,7 +83283,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1742059161
 RectTransform:
   m_ObjectHideFlags: 0
@@ -83195,15 +83320,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.21960784, g: 0.16470589, b: 0.12941177, a: 0.392}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 21300000, guid: 00d0c35e02c578f469c4296ead385a39, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -92369,12 +92494,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u0130LK ADIM\r\n\r\nBir zamanlar insanlar\u0131n topland\u0131\u011F\u0131,\r\nkahkahalar\u0131n
-    ve tabak seslerinin y\xFCkseldi\u011Fi yere git.\r\n\r\nOrada art\u0131k kimse
-    yemek yemiyor.\r\nAma sipari\u015Fler h\xE2l\xE2 bekliyor.\r\n\r\nA\xE7l\u0131\u011F\u0131n\u0131
-    gidermek i\xE7in de\u011Fil,\r\nkapal\u0131 bir hesab\u0131 a\xE7mak i\xE7in
-    oradas\u0131n.\r\n\r\nHARFlerin ard\u0131ndaki s\u0131rr\u0131 \xE7\xF6z.\r\n\u0130lk
-    par\xE7an seni bekliyor.\r\n\r\n\u2014 Seni bekleyen biri"
+  m_text: "**\u0130LK ADIM**\n\nHer \u015Feyin bir ba\u015Flang\u0131c\u0131 vard\u0131r.\n\nSeninki
+    de burada bir yerlerde.\n\nBir zamanlar insanlar\u0131n yemek yedi\u011Fi yere
+    git.\n\nArt\u0131k masalar bo\u015F.\n\nSipari\u015Fler yar\u0131m kalm\u0131\u015F.\n\nAma
+    bir hesap h\xE2l\xE2 kapanmad\u0131.\n\n\xD6nce o hesab\u0131 kapat."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -92383,8 +92506,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4280100144
-  m_fontColor: {r: 0.1882353, g: 0.14509805, b: 0.11372549, a: 1}
+    rgba: 4294177779
+  m_fontColor: {r: 0.9529412, g: 0.9529412, b: 0.9529412, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -99723,15 +99846,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -3736103955076234904, guid: dbb0d416124302b468ae6e2b89813669, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 11.923
+      value: 10.944
       objectReference: {fileID: 0}
     - target: {fileID: -3736103955076234904, guid: dbb0d416124302b468ae6e2b89813669, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.651
+      value: 4.53
       objectReference: {fileID: 0}
     - target: {fileID: -3736103955076234904, guid: dbb0d416124302b468ae6e2b89813669, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 6.781
+      value: 6.857
       objectReference: {fileID: 0}
     - target: {fileID: -3736103955076234904, guid: dbb0d416124302b468ae6e2b89813669, type: 3}
       propertyPath: m_LocalRotation.w
@@ -101108,3 +101231,4 @@ SceneRoots:
   - {fileID: 276312455}
   - {fileID: 250675668}
   - {fileID: 542362800}
+  - {fileID: 552596603}
