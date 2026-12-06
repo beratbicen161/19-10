@@ -4,6 +4,11 @@
 
 *RetroOyun tarafından Unity ile geliştirilmektedir.*
 
+<p align="center">
+  <img src="screenshots/ana-menu.webp" alt="19:10 ana menüsü" width="850">
+</p>
+
+
 ## Oyun Hakkında
 
 Kendinizi sessizliğe gömülmüş, iki katlı ve terk edilmiş bir alışveriş merkezinde bulursunuz. Bulunduğunuz yer yabancı görünse de bazı ayrıntılar garip biçimde tanıdıktır. Mağazaları ve karanlık koridorları keşfettikçe geçmişinize uzanan ipuçlarıyla karşılaşırsınız.
@@ -20,6 +25,16 @@ Kendinizi sessizliğe gömülmüş, iki katlı ve terk edilmiş bir alışveriş
 - **Parça parça oluşan çıkış kapısı:** Tamamlanan her bulmaca, kapının yeni bir parçasını açığa çıkarır.
 - **Zamana karşı final:** Hikâyenin son bölümünde geri sayım baskısı.
 - **İki farklı son:** Finaldeki seçimleriniz ve zamanlamanız sonucu belirler.
+
+## Oyundan Görüntüler
+
+| AVM Yemek Alanı | AVM Koridoru |
+| :---: | :---: |
+| ![AVM yemek alanı](screenshots/yemek-alani.webp) | ![AVM koridoru](screenshots/avm-koridoru.webp) |
+
+<p align="center">
+  <img src="screenshots/guvenlik-odasi.webp" alt="Güvenlik odası" width="750">
+</p>
 
 ## Kontroller
 
