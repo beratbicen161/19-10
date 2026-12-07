@@ -93,7 +93,7 @@ Sekiz bulmaca, iyi ve kötü son koşulları ve final sahneleri oluşturulmuştu
 
 ## Geliştirici
 
-**Proje:** RetroOyun  
+**Proje:** BeTeGames  
 **Oyun:** 19:10  
 **Oyun motoru:** Unity
 
